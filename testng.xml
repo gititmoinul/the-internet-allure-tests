@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="the-internet Allure Demo Suite" verbose="1">
+    <listeners>
+        <listener class-name="com.example.theinternet.listeners.AllureTestListener"/>
+    </listeners>
+
+    <!-- 1 PASSED (critical), 1 FAILED (AssertionError), 1 SKIPPED (dependsOnMethods) -->
+    <test name="Form Authentication - Passed, Failed, Skipped">
+        <classes>
+            <class name="com.example.theinternet.tests.LoginTests"/>
+        </classes>
+    </test>
+
+    <!-- 2 PASSED -->
+    <test name="Browser Dialogs and Dynamic Loading - Passed">
+        <classes>
+            <class name="com.example.theinternet.tests.JavaScriptAlertsTests"/>
+            <class name="com.example.theinternet.tests.DynamicLoadingTests"/>
+        </classes>
+    </test>
+
+    <!-- 1 BROKEN (TimeoutException) -->
+    <test name="Missing Element - Broken">
+        <classes>
+            <class name="com.example.theinternet.tests.BrokenScenarioTests"/>
+        </classes>
+    </test>
+</suite>

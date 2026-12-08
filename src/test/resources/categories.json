@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Product defects",
+    "matchedStatuses": ["failed"],
+    "traceRegex": "(?s).*AssertionError.*"
+  },
+  {
+    "name": "Test defects",
+    "matchedStatuses": ["broken"],
+    "traceRegex": "(?s).*(WebDriverException|TimeoutException|NoSuchElementException).*"
+  }
+]
